@@ -1,9 +1,9 @@
 @echo off
-title Compilador DualSense Real MMDevice Mic Mute v25
+title Compilador DualSense Windows Audio & Mic Mute Sync PS5 y PS4 v36
 color 0A
 
 echo ============================================================
-echo   COMPILANDO SOLUCION DEFINITIVA DE MUTEO REAL (v25)
+echo   COMPILANDO DUALSENSE WINDOWS AUDIO & MIC MUTE SYNC (v36)
 echo ============================================================
 echo.
 

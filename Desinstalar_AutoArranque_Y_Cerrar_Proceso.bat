@@ -1,5 +1,5 @@
 @echo off
-title Desinstalador y Cierre Completo de DualSense Control
+title Desinstalador DualSense Windows Audio & Mic Mute Sync PS5 y PS4
 color 0C
 
 net session >nul 2>&1
@@ -9,7 +9,7 @@ if %errorLevel% neq 0 (
 )
 
 echo ============================================================
-echo   ELIMINANDO AUTO-ARRANQUE Y CERRANDO PROCESOS DUALSENSE
+echo   ELIMINANDO AUTO-ARRANQUE Y CERRANDO PROCESOS (PS5 Y PS4)
 echo ============================================================
 echo.
 

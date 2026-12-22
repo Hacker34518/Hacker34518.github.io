@@ -1,5 +1,5 @@
 @echo off
-title Instalador de Auto-Arranque Silencioso
+title Instalador DualSense Windows Audio & Mic Mute Sync PS5 y PS4
 color 0B
 
 net session >nul 2>&1
@@ -9,7 +9,7 @@ if %errorLevel% neq 0 (
 )
 
 echo ============================================================
-echo   INSTALADOR DE AUTO-ARRANQUE SILENCIOSO PARA DUALSENSE
+echo   INSTALADOR DE AUTO-ARRANQUE SILENCIOSO (PS5 Y PS4)
 echo ============================================================
 echo.
 
